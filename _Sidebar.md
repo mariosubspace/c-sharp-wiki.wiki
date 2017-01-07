@@ -1,9 +1,9 @@
 * [Main](https://github.com/MarioSubspace/notes-c-sharp/wiki/Main)  
 * [Console I/O](https://github.com/MarioSubspace/notes-c-sharp/wiki/Console-IO)  
-* Strings
-* Arrays  
-  * Matricies 
-  * Jagged  
+* [Strings](https://github.com/MarioSubspace/notes-c-sharp/wiki/Strings)  
+* [Arrays](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays)  
+  * [Matrices](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays
+  * [Jagged](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays
 * Parameters  
   * Modifiers  
   * Optional  

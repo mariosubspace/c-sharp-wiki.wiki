@@ -1,12 +1,12 @@
 ### Null Coalescing Operator (??)
-Returns an alternate value on null.
+_Returns an alternate value on null._
 
 ```cs
 Card cardB = cardA ?? new Card("2C"); // If cardA is null, return new Card.
 ```
 
 ### Null Conditional Operator (?.)
-Provides safe method access. Also known as "Elvis operator."
+_Provides safe method access. Also known as "Elvis operator."_
 
 ```cs
 Card cardA = deckA?.Get(1);

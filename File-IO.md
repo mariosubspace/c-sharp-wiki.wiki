@@ -1,7 +1,7 @@
 `System.IO` contains many classes for file I/O.
 * `BinaryReader`/`BinaryWriter` - store and retrieve primitive data types as a binary value.  
 * `BufferedStream` - provides temporary storage for a stream of bytes that you can later commit to disk.  
-* `Directory`/DirectoryInfo` - manipulate a machine's directory structure. `Directory` exposes functionality with _static_ members, while the `DirectoryInfo` type exposes similar functionality from a valid _object reference_.
+* `Directory`/`DirectoryInfo` - manipulate a machine's directory structure. `Directory` exposes functionality with _static_ members, while the `DirectoryInfo` type exposes similar functionality from a valid _object reference_.
 * `DriveInfo` - detailed information about system drives.  
 * `File`  
 * `FileInfo`  

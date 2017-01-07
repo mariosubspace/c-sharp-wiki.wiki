@@ -9,7 +9,7 @@
 * [Enums](https://github.com/MarioSubspace/notes-c-sharp/wiki/Enums)  
 * [Exceptions](https://github.com/MarioSubspace/notes-c-sharp/wiki/Exceptions)  
 * [Generics](https://github.com/MarioSubspace/notes-c-sharp/wiki/Generics)  
-  * [Constraints](https://github.com/MarioSubspace/notes-c-sharp/wiki/Generics)  
+  * [Constraints](https://github.com/MarioSubspace/notes-c-sharp/wiki/Generics#generic-constraints)  
   * [System.Collection.Generics](https://github.com/MarioSubspace/notes-c-sharp/wiki/Generics#the-systemcollectiongenerics-namespace)  
 * [Interfaces](https://github.com/MarioSubspace/notes-c-sharp/wiki/Interfaces)  
 * [Iterators](https://github.com/MarioSubspace/notes-c-sharp/wiki/Iterators)  

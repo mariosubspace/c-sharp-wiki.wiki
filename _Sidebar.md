@@ -45,6 +45,7 @@
 * [Literal Notation](https://github.com/MarioSubspace/notes-c-sharp/wiki/Literal-Notation)  
 * [Object Lifetime](https://github.com/MarioSubspace/notes-c-sharp/wiki/Object-Lifetime)  
 * [Operator Overloading](https://github.com/MarioSubspace/notes-c-sharp/wiki/Operator-Overloading)  
+* [Overflow Checking](https://github.com/MarioSubspace/notes-c-sharp/wiki/Overflow-Checking)  
 * [Partial Classes](https://github.com/MarioSubspace/notes-c-sharp/wiki/Partial-Classes)  
 * [Pointers](https://github.com/MarioSubspace/notes-c-sharp/wiki/Pointers)  
 * [Process Structure](https://github.com/MarioSubspace/notes-c-sharp/wiki/Process-Structure)  

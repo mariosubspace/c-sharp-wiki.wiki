@@ -35,8 +35,10 @@
 ---  
 
 * [Boxing](https://github.com/MarioSubspace/notes-c-sharp/wiki/Boxing)  
+* [Conversion Methods](https://github.com/MarioSubspace/notes-c-sharp/wiki/Conversion-Methods)  
 * [Indexer Methods](https://github.com/MarioSubspace/notes-c-sharp/wiki/Indexer-Methods)
 * [Literal Notation](https://github.com/MarioSubspace/notes-c-sharp/wiki/Literal-Notation)  
+* [Operator Overloading](https://github.com/MarioSubspace/notes-c-sharp/wiki/Operator-Overloading)  
 * [Partial Classes](https://github.com/MarioSubspace/notes-c-sharp/wiki/Partial-Classes)  
 * [Shadowing](https://github.com/MarioSubspace/notes-c-sharp/wiki/Shadowing)  
 * [Static Import](https://github.com/MarioSubspace/notes-c-sharp/wiki/Static-Import)  

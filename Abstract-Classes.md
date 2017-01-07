@@ -6,6 +6,6 @@ abstract class MyAbstractClass
 
 class AnotherClass : MyAbstractClass
 {
-  public override void AbstractMethod() { /* ... */ } // Child class implements method.
+  public override void AbstractMethod() { /* ... */ }
 }
 ```

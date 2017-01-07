@@ -46,6 +46,7 @@
 * [Object Lifetime](https://github.com/MarioSubspace/notes-c-sharp/wiki/Object-Lifetime)  
 * [Operator Overloading](https://github.com/MarioSubspace/notes-c-sharp/wiki/Operator-Overloading)  
 * [Partial Classes](https://github.com/MarioSubspace/notes-c-sharp/wiki/Partial-Classes)  
+* [Pointers](https://github.com/MarioSubspace/notes-c-sharp/wiki/Pointers)  
 * [Process Structure](https://github.com/MarioSubspace/notes-c-sharp/wiki/Process-Structure)  
 * [Shadowing](https://github.com/MarioSubspace/notes-c-sharp/wiki/Shadowing)  
 * [Static Import](https://github.com/MarioSubspace/notes-c-sharp/wiki/Static-Import)  

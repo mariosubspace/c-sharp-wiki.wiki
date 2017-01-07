@@ -35,6 +35,7 @@
 ---  
 
 * [Boxing](https://github.com/MarioSubspace/notes-c-sharp/wiki/Boxing)  
+* [Indexer Methods](https://github.com/MarioSubspace/notes-c-sharp/wiki/Indexer-Methods)
 * [Literal Notation](https://github.com/MarioSubspace/notes-c-sharp/wiki/Literal-Notation)  
 * [Partial Classes](https://github.com/MarioSubspace/notes-c-sharp/wiki/Partial-Classes)  
 * [Shadowing](https://github.com/MarioSubspace/notes-c-sharp/wiki/Shadowing)  

@@ -24,7 +24,9 @@ public struct Point<T>
 Generic class using constraints on the generic type.
 ```cs
 public class MyGenericClass<T> where T : class, IDrawable, new()
-{ }
+{
+ // ...
+}
 ```
 
 **Possible Constraints:**

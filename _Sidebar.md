@@ -3,7 +3,7 @@
 * [Strings](https://github.com/MarioSubspace/notes-c-sharp/wiki/Strings)  
 * [Arrays](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays)  
   * [Matrices](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays#matrices)
-  * [Jagged](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays#jagged)
+  * [Jagged Arrays](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays#jagged-arrays)
 * Parameters  
   * Modifiers  
   * Optional  

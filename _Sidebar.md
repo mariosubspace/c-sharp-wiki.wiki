@@ -14,6 +14,7 @@
   * [EventArgs](https://github.com/MarioSubspace/notes-c-sharp/wiki/Delegates#eventargs)  
 * [Enums](https://github.com/MarioSubspace/notes-c-sharp/wiki/Enums)  
 * [Exceptions](https://github.com/MarioSubspace/notes-c-sharp/wiki/Exceptions)  
+* [Extension Methods](https://github.com/MarioSubspace/notes-c-sharp/wiki/Extension-Methods)  
 * [Generics](https://github.com/MarioSubspace/notes-c-sharp/wiki/Generics)  
   * [Constraints](https://github.com/MarioSubspace/notes-c-sharp/wiki/Generics#generic-constraints)  
   * [System.Collection.Generics](https://github.com/MarioSubspace/notes-c-sharp/wiki/Generics#the-systemcollectiongenerics-namespace)  

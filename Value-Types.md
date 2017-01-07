@@ -27,3 +27,17 @@ struct Point
   }
 }
 ```
+
+### Nullable
+
+ValueTypes cannot be assigned null. They must be wrapped in Nullable<T>.
+
+```cs
+System.Nullable<int> i = null;
+```
+
+There is a convenient shorthand for this (?).
+```cs
+int? i = null;
+bool? b = null;
+float? t = 0.1f;

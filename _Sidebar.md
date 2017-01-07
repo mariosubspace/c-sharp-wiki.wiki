@@ -14,7 +14,7 @@
   * [Nullable](https://github.com/MarioSubspace/notes-c-sharp/wiki/Value-Types#nullable)  
 * [Null Operators](https://github.com/MarioSubspace/notes-c-sharp/wiki/Null-Operators)  
 * [Access Modifiers](https://github.com/MarioSubspace/notes-c-sharp/wiki/Access-Modifiers)  
-* [Sealed Keyword](https://github.com/MarioSubspace/notes-c-sharp/wiki/"Sealed"-Keyword)  
+* ["Sealed" Keyword](https://github.com/MarioSubspace/notes-c-sharp/wiki/"Sealed"-Keyword)  
 * Miscellaneous  
   * [Static Import](https://github.com/MarioSubspace/notes-c-sharp/wiki/Static-Import)  
   * [Literal Notation](https://github.com/MarioSubspace/notes-c-sharp/wiki/Literal-Notation)  

@@ -8,6 +8,7 @@
 * [Const Fields](https://github.com/MarioSubspace/notes-c-sharp/wiki/Const-Fields)  
 * [Enums](https://github.com/MarioSubspace/notes-c-sharp/wiki/Enums)  
 * [Exceptions](https://github.com/MarioSubspace/notes-c-sharp/wiki/Exceptions)  
+* [Generics](https://github.com/MarioSubspace/notes-c-sharp/wiki/Generics)  
 * [Interfaces](https://github.com/MarioSubspace/notes-c-sharp/wiki/Interfaces)  
 * [Iterators](https://github.com/MarioSubspace/notes-c-sharp/wiki/Iterators)  
 * [Main](https://github.com/MarioSubspace/notes-c-sharp/wiki/Main)  

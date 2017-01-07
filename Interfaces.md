@@ -42,7 +42,7 @@ public interface ICloneable
 
 ### IComparable and IComparer
 
-`IComparable` is notable utilized by `Arrays.Sort`.
+`IComparable` is notably utilized by `Arrays.Sort`.
 ```cs
 public interface IComparable
 {

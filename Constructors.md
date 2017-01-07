@@ -11,5 +11,8 @@ You can initialize static variables with the static constructor. This is called 
 once on first instantiation of the class, or on static member access.
 
 ```cs
-static MyStaticConstructor() { }
+static MyClass()
+{
+  // Initialize some static variable.
+}
 ```

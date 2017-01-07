@@ -11,13 +11,13 @@ var a = new[] {1, 2, 3};
 ```
 
 
-# Matrices
+## Matrices
 
 ```cs
 int[,] mat = new int[3, 4];
 ```
 
-# Jagged
+## Jagged
 
 ```cs
 int[][] jag = new int[3][];

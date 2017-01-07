@@ -2,10 +2,12 @@
 
 ```cs
 string.Format("{0} {1} {2}", a, b, c);
-string.Format("{0:d9}", someNumber);
 ```
 
-The second example shows how specific formatting can be applied. That is, limiting decimal place precision, padding, etc.
+With format specification.
+```cs
+string.Format("{0:d9}", someNumber);
+```
 
 ### Verbatim Strings
 

@@ -1,5 +1,5 @@
 * Main  
-* Console I/O  
+* [Console I/O](https://github.com/MarioSubspace/notes-c-sharp/wiki/Console+IO)  
 * Strings
 * Arrays  
   * Matricies 

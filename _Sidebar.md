@@ -8,4 +8,5 @@
 * [Enums](https://github.com/MarioSubspace/notes-c-sharp/wiki/Enums)  
 * [Value Types](https://github.com/MarioSubspace/notes-c-sharp/wiki/Value-Types)  
   * [Structs](https://github.com/MarioSubspace/notes-c-sharp/wiki/Value-Types#structs)  
+  * [Nullable](https://github.com/MarioSubspace/notes-c-sharp/wiki/Value-Types#nullable)  
 * [Null Operators](https://github.com/MarioSubspace/notes-c-sharp/wiki/Null-Operators)  

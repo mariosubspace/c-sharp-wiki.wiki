@@ -20,6 +20,7 @@
   * [System.Collection.Generics](https://github.com/MarioSubspace/notes-c-sharp/wiki/Generics#the-systemcollectiongenerics-namespace)  
 * [Interfaces](https://github.com/MarioSubspace/notes-c-sharp/wiki/Interfaces)  
 * [Iterators](https://github.com/MarioSubspace/notes-c-sharp/wiki/Iterators)  
+* [LINQ](https://github.com/MarioSubspace/notes-c-sharp/wiki/LINQ)  
 * [Main](https://github.com/MarioSubspace/notes-c-sharp/wiki/Main)  
 * [Null Operators](https://github.com/MarioSubspace/notes-c-sharp/wiki/Null-Operators)  
 * [Parameters](https://github.com/MarioSubspace/notes-c-sharp/wiki/Parameters)  

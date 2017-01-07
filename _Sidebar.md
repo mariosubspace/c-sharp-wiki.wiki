@@ -11,3 +11,5 @@
   * [Structs](https://github.com/MarioSubspace/notes-c-sharp/wiki/Value-Types#structs)  
   * [Nullable](https://github.com/MarioSubspace/notes-c-sharp/wiki/Value-Types#nullable)  
 * [Null Operators](https://github.com/MarioSubspace/notes-c-sharp/wiki/Null-Operators)  
+* Miscellaneous  
+  * [Static Import](https://github.com/MarioSubspace/notes-c-sharp/wiki/Static-Import)  

@@ -36,6 +36,7 @@
 
 ---  
 
+* [Anonymous Types](https://github.com/MarioSubspace/notes-c-sharp/wiki/Anonymous-Types)  
 * [Boxing](https://github.com/MarioSubspace/notes-c-sharp/wiki/Boxing)  
 * [Conversion Methods](https://github.com/MarioSubspace/notes-c-sharp/wiki/Conversion-Methods)  
 * [Indexer Methods](https://github.com/MarioSubspace/notes-c-sharp/wiki/Indexer-Methods)

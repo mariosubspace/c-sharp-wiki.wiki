@@ -1,5 +1,7 @@
 * [Abstract Classes](https://github.com/MarioSubspace/notes-c-sharp/wiki/Abstract-Classes)  
 * [Access Modifiers](https://github.com/MarioSubspace/notes-c-sharp/wiki/Access-Modifiers)  
+* [Anonymous Methods](https://github.com/MarioSubspace/notes-c-sharp/wiki/Anonymous-Methods)  
+  * [Lambdas](https://github.com/MarioSubspace/notes-c-sharp/wiki/Anonymous-Methods#lambda-expressions)  
 * [Arrays](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays)  
   * [Matrices](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays#matrices)  
   * [Jagged Arrays](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays#jagged-arrays)  

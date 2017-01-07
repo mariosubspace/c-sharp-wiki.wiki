@@ -4,6 +4,7 @@ Welcome! These are an assortment of notes on various topics. Use this for quick 
 * [Access Modifiers](https://github.com/MarioSubspace/notes-c-sharp/wiki/Access-Modifiers)  
 * [Anonymous Methods](https://github.com/MarioSubspace/notes-c-sharp/wiki/Anonymous-Methods)  
   * [Lambdas](https://github.com/MarioSubspace/notes-c-sharp/wiki/Anonymous-Methods#lambda-expressions)  
+* [Anonymous Types](https://github.com/MarioSubspace/notes-c-sharp/wiki/Anonymous-Types)  
 * [Arrays](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays)  
   * [Matrices](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays#matrices)  
   * [Jagged Arrays](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays#jagged-arrays)  
@@ -40,7 +41,6 @@ Welcome! These are an assortment of notes on various topics. Use this for quick 
 
 ---  
 
-* [Anonymous Types](https://github.com/MarioSubspace/notes-c-sharp/wiki/Anonymous-Types)  
 * [Boxing](https://github.com/MarioSubspace/notes-c-sharp/wiki/Boxing)  
 * [Conversion Methods](https://github.com/MarioSubspace/notes-c-sharp/wiki/Conversion-Methods)  
 * [Indexer Methods](https://github.com/MarioSubspace/notes-c-sharp/wiki/Indexer-Methods)

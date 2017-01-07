@@ -21,7 +21,7 @@
 * ["Is" and "As"](https://github.com/MarioSubspace/notes-c-sharp/wiki/"Is"-and-"As")  
 * [Abstract Classes](https://github.com/MarioSubspace/notes-c-sharp/wiki/Abstract-Classes)  
 * [Interfaces](https://github.com/MarioSubspace/notes-c-sharp/wiki/Interfaces)  
----
+---  
 * [Boxing](https://github.com/MarioSubspace/notes-c-sharp/wiki/Boxing)  
 * [Static Import](https://github.com/MarioSubspace/notes-c-sharp/wiki/Static-Import)  
 * [Literal Notation](https://github.com/MarioSubspace/notes-c-sharp/wiki/Literal-Notation)  

@@ -4,8 +4,6 @@
 * [Arrays](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays)  
   * [Matrices](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays#matrices)
   * [Jagged Arrays](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays#jagged-arrays)
-* Parameters  
-  * Modifiers  
-  * Optional  
-* Enums
+* [Parameters](https://github.com/MarioSubspace/notes-c-sharp/wiki/Parameters)  
+* [Enums](https://github.com/MarioSubspace/notes-c-sharp/wiki/Enums)  
  

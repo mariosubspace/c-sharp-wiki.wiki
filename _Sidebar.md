@@ -12,6 +12,7 @@
 * [Value Types](https://github.com/MarioSubspace/notes-c-sharp/wiki/Value-Types)  
   * [Structs](https://github.com/MarioSubspace/notes-c-sharp/wiki/Value-Types#structs)  
   * [Nullable](https://github.com/MarioSubspace/notes-c-sharp/wiki/Value-Types#nullable)  
+* [Polymorphism](https://github.com/MarioSubspace/notes-c-sharp/wiki/Polymorphism)  
 * [Null Operators](https://github.com/MarioSubspace/notes-c-sharp/wiki/Null-Operators)  
 * [Access Modifiers](https://github.com/MarioSubspace/notes-c-sharp/wiki/Access-Modifiers)  
 * ["Sealed" Keyword](https://github.com/MarioSubspace/notes-c-sharp/wiki/"Sealed"-Keyword)  

@@ -10,6 +10,13 @@ Implicitly-typed
 var a = new[] {1, 2, 3};
 ```
 
+
+# Matrices
+
+```cs
+int[,] mat = new int[3, 4];
+```
+
 # Jagged
 
 ```cs
@@ -18,10 +25,4 @@ for (int i = 0; i < 3; ++i)
 {
   jag[i] = new int[4];
 }
-```
-
-# Matrices
-
-```cs
-int[,] mat = new int[3, 4];
 ```

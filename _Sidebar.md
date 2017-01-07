@@ -21,6 +21,7 @@
   * [Constraints](https://github.com/MarioSubspace/notes-c-sharp/wiki/Generics#generic-constraints)  
   * [System.Collection.Generics](https://github.com/MarioSubspace/notes-c-sharp/wiki/Generics#the-systemcollectiongenerics-namespace)  
 * [Interfaces](https://github.com/MarioSubspace/notes-c-sharp/wiki/Interfaces)  
+  * [IDisposable](https://github.com/MarioSubspace/notes-c-sharp/wiki/IDisposable)    
 * [Iterators](https://github.com/MarioSubspace/notes-c-sharp/wiki/Iterators)  
 * [LINQ](https://github.com/MarioSubspace/notes-c-sharp/wiki/LINQ)  
 * [Main](https://github.com/MarioSubspace/notes-c-sharp/wiki/Main)  

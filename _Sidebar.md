@@ -22,6 +22,7 @@
 * [Abstract Classes](https://github.com/MarioSubspace/notes-c-sharp/wiki/Abstract-Classes)  
 * [Interfaces](https://github.com/MarioSubspace/notes-c-sharp/wiki/Interfaces)  
 * Miscellaneous  
+  * [Boxing](https://github.com/MarioSubspace/notes-c-sharp/wiki/Boxing)  
   * [Static Import](https://github.com/MarioSubspace/notes-c-sharp/wiki/Static-Import)  
   * [Literal Notation](https://github.com/MarioSubspace/notes-c-sharp/wiki/Literal-Notation)  
   * [Partial Classes](https://github.com/MarioSubspace/notes-c-sharp/wiki/Partial-Classes)  

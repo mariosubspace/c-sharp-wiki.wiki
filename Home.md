@@ -1,4 +1,4 @@
-Welcome to my C# notes Wiki! These are an assortment of notes on various topics. Not a study guide by any means, just for use in quick reference or review.
+Welcome to C# Notes Wiki! These are an assortment of notes on various topics. Not a study guide by any means, just for use in quick reference or review.
 
 * [Abstract Classes](https://github.com/MarioSubspace/notes-c-sharp/wiki/Abstract-Classes)  
 * [Access Modifiers](https://github.com/MarioSubspace/notes-c-sharp/wiki/Access-Modifiers)  

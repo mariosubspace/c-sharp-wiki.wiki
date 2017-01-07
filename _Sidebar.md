@@ -43,6 +43,7 @@
 * [Conversion Methods](https://github.com/MarioSubspace/notes-c-sharp/wiki/Conversion-Methods)  
 * [Indexer Methods](https://github.com/MarioSubspace/notes-c-sharp/wiki/Indexer-Methods)
 * [Literal Notation](https://github.com/MarioSubspace/notes-c-sharp/wiki/Literal-Notation)  
+* [Object Lifetime](https://github.com/MarioSubspace/notes-c-sharp/wiki/Object-Lifetime)  
 * [Operator Overloading](https://github.com/MarioSubspace/notes-c-sharp/wiki/Operator-Overloading)  
 * [Partial Classes](https://github.com/MarioSubspace/notes-c-sharp/wiki/Partial-Classes)  
 * [Shadowing](https://github.com/MarioSubspace/notes-c-sharp/wiki/Shadowing)  

@@ -3,9 +3,8 @@
 * `BufferedStream` - provides temporary storage for a stream of bytes that you can later commit to disk.  
 * `Directory`/`DirectoryInfo` - manipulate a machine's directory structure. `Directory` exposes functionality with _static_ members, while the `DirectoryInfo` type exposes similar functionality from a valid _object reference_.
 * `DriveInfo` - detailed information about system drives.  
-* `File`  
-* `FileInfo`  
-* `FileStream`  
+* `File`/`FileInfo` - manipulate a machine's files. `File` exposes functionality with _static_ members, while the `FileInfo` type exposes similar functionality from a valid _object reference_.  
+* `FileStream` - random access to a file, with data represented as a stream of bytes.  
 * `FileSystemWatcher` - monitor modification of files in a specified directory.  
 * `MemoryStream` - random access to data stored in memory rather than in a physical file.  
 * `Path` - performs operations on string types that contain file path information in a platform independent manner.  

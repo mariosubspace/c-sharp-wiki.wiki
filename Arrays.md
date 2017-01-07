@@ -17,7 +17,7 @@ var a = new[] {1, 2, 3};
 int[,] mat = new int[3, 4];
 ```
 
-### Jagged
+### Jagged Arrays
 
 ```cs
 int[][] jag = new int[3][];

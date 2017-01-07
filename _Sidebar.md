@@ -15,4 +15,4 @@
 * [Access Modifiers](https://github.com/MarioSubspace/notes-c-sharp/wiki/Access-Modifiers)  
 * Miscellaneous  
   * [Static Import](https://github.com/MarioSubspace/notes-c-sharp/wiki/Static-Import)  
-  * [Object-Literal Notation](https://github.com/MarioSubspace/notes-c-sharp/wiki/Object-Literal-Notation)  
+  * [Literal Notation](https://github.com/MarioSubspace/notes-c-sharp/wiki/Literal-Notation)  

@@ -18,6 +18,7 @@
 * [Access Modifiers](https://github.com/MarioSubspace/notes-c-sharp/wiki/Access-Modifiers)  
 * ["Sealed" Keyword](https://github.com/MarioSubspace/notes-c-sharp/wiki/"Sealed"-Keyword)  
 * ["Base" Keyword](https://github.com/MarioSubspace/notes-c-sharp/wiki/"Base"-Keyword)  
+* ["Is" and "As"](https://github.com/MarioSubspace/notes-c-sharp/wiki/"Is"-and-"As")  
 * [Abstract Classes](https://github.com/MarioSubspace/notes-c-sharp/wiki/Abstract-Classes)  
 * [Interfaces](https://github.com/MarioSubspace/notes-c-sharp/wiki/Interfaces)  
 * Miscellaneous  

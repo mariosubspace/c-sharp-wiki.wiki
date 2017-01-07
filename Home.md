@@ -1,4 +1,4 @@
-Welcome! These are an assortment of notes on various topics. Use may use this for quick reference or review. It's by no means a tutorial or course of any kind!
+Welcome! These are an assortment of notes on various topics. Use this for quick reference or review. It's by no means a tutorial or course of any kind!
 
 * [Abstract Classes](https://github.com/MarioSubspace/notes-c-sharp/wiki/Abstract-Classes)  
 * [Access Modifiers](https://github.com/MarioSubspace/notes-c-sharp/wiki/Access-Modifiers)  

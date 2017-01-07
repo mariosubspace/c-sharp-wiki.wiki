@@ -26,11 +26,11 @@ public void MyFunc(string a) { }
 GenericDel<string> strTarget = MyFunc;
 ```
 
-### Action<...> and Func<...>
+## Action<...> and Func<...>
 
 These two are out-of-the-box, generic delegate types for simplifying the definition of a delegate.
 
-#### Action<...>
+### Action<...>
 
 * Takes up to 16 arguments.  
 * Can only point to functions with a `void` return type.  
@@ -44,7 +44,7 @@ target("hello", ConsoleColor.Blue);
 As you can see in the example, the types in the generic parameter list define the
 types of the parameters the delegate methods take in.
 
-#### Func<...>
+### Func<...>
 
 * Takes up to 16 arguments.  
 * The last generic parameter is the return type.
@@ -55,7 +55,7 @@ Func<int, string> target = IntToString;
 string s = target(5);
 ```
 
-### Predicate<T>
+## Predicate<T>
 
 Defined in the System as such:
 ```cs
@@ -64,7 +64,7 @@ public delegate bool Predicate<T>(T obj);
 
 This is used in places like `List.FindAll()`.
 
-### Events
+## Events
 
 Events are a special kind of multicast delegate that can only be invoked
 from within the class or struct where they are declared (the publisher class).
@@ -74,7 +74,7 @@ public delegate string MyDelegate(int a);
 public event MyDelegate MyEvent;
 ```
 
-### EventArgs
+## EventArgs
 
 Microsoft's recommended pattern for how to publish data with a delegate.
 
@@ -99,7 +99,7 @@ public class MyEventArgs
 MyEvent(this, new MyEventArgs("Hey, this is some event data."));
 ```
 
-#### EventHandler<T>
+### EventHandler<T>
 
 Given the recommended (object sender, EventArgs e) pattern, there is a generic
 event type Microsoft provides to streamline this.
@@ -110,7 +110,7 @@ public event EventHandler<MyEventArgs> MyEvent;
 
 You don't need to define the delegate in this case.
 
-### Delegates: Behind the Scenes
+## Delegates: Behind the Scenes
 
 The compiler generates a class for a delegate type.
 ```cs

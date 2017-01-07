@@ -9,3 +9,19 @@ Implicitly-typed
 ```cs
 var a = new[] {1, 2, 3};
 ```
+
+# Jagged
+
+```cs
+int[][] jag = new int[3][];
+for (int i = 0; i < 3; ++i)
+{
+  jag[i] = new int[4];
+}
+```
+
+# Matrices
+
+```cs
+int[,] mat = new int[3, 4];
+```

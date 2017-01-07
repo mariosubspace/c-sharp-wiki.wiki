@@ -1,8 +1,8 @@
 ### Chaining
 
 ```cs
-public Card(char rank, char suit) { } // Master constructor.
-public Card() : this('2', 'C') { } // Use master constructor.
+public Card(char rank, char suit) { } // The master constructor.
+public Card() : this('2', 'C') { } // Chain to the master constructor.
 ```
 
 ### Static

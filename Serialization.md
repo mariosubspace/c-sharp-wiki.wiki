@@ -125,3 +125,45 @@ Formatters also analyze the members in the object graph:
 * If the object is marked `[Serializable]`, a check is made to determine whether the object implements the `ISerializable` interface. If this is the case, `GetObjectData()` is called on the object.  
 * If the object does not implement `ISerializable`, the default serialization process is used, serializing all fields not marked `[NotSerialized]`.
 * Other serialization attributes are also examined.  
+
+### Custom Serialization Example with ISerializable
+
+This example serializes strings out in uppercase, and reconstructs the object with lowercase strings.
+
+```cs
+[Serializable]
+class MySpecialClass : ISerializable
+{
+  private string A;
+  private string B;
+
+  public MySpecialClass() {}
+
+  protected MySpecialClass(SerializationInfo info, StreamingContext ctx)
+  {
+    A = info.GetString("str_A").ToLower();
+    B = info.GetString("str_B").ToLower();
+  }
+
+  void ISerializable.GetObjectData(SerializationInfo info, StreamingContext ctx)
+  {
+    info.AddValue("str_A", A.ToUpper());
+    info.AddValue("str_B", B.ToUpper());
+  }
+}
+```
+
+### Custom Serialization with Lifecycle Attributes
+
+Aside from the above example, you can customize serialization with only the serialization lifecycle attributes: `[OnSerialized]`, `[OnDeserializing]`, etc.
+
+These attributes require the method to have a specific signature.
+
+```cs
+[OnSerializing]
+private void OnSerializing(StreamingContext ctx)
+{
+  A = A.ToUpper(); // The downside is that this overwrites the value in the instance.
+  B = B.ToUpper(); // But in many serialization cases, that's totally fine.
+}
+```

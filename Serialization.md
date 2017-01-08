@@ -92,7 +92,7 @@ Most types in the `System.Collections` namespace are serializable.
 
 ### ISerializable
 
-This interface is very simple. `GetObjectData()` is called be the formatter.
+This interface is very simple. `GetObjectData()` is called by the formatter.
 
 ```cs
 public interface ISerializable

@@ -76,3 +76,16 @@ public interface IRemotingFormatter : IFormatter
 ### Collections
 
 Most types in the `System.Collections` namespace are serializable.
+
+## Customizing Serialization
+
+The `System.Runtime.Serialization` namespace provides several types for this.
+
+* `ISerializable` - You can implement this on a `[Serializable]` type to control its serialization.  
+* `ObjectIDGenerator` - Generates IDs for members in an object graph.  
+* `[OnDeserialized]` - Mark method to be called after deserialization.  
+* `[OnDeserializing]` - Mark method to be called before deserialization.  
+* `[OnSerialized]` - Mark method to be called on after serialization.  
+* `[OnSerializing]` - Mark method to be called on before serialization.  
+* `[OptionalField]` - Mark field that can be missing (?).  
+* `SerializationInfo` - This class is essentially a dictionary, or _property bag_, holding name-value pairs used in the serialization process.  

@@ -42,7 +42,7 @@ Welcome! These are an assortment of notes on various topics. Use this for quick 
 * ["Is" and "As"](https://github.com/MarioSubspace/notes-c-sharp/wiki/"Is"-and-"As")  
 * ["Sealed" Keyword](https://github.com/MarioSubspace/notes-c-sharp/wiki/"Sealed"-Keyword)  
 
----  
+***   
 
 * [Boxing](https://github.com/MarioSubspace/notes-c-sharp/wiki/Boxing)  
 * [Conversion Methods](https://github.com/MarioSubspace/notes-c-sharp/wiki/Conversion-Methods)  

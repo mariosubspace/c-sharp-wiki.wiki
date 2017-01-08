@@ -120,6 +120,8 @@ When the `BinaryFormatter` serializes an object, the following information is us
 * The name of the assembly defining the object graph (e.g. MyApp.exe).  
 * An instance of the `SerializationInfo` class that contains all stateful data maintained by the members in the object graph.  
 
+The `SoapFormatter` uses the information similarly, but the `XmlSerializer` ignores the fully qualified name and assembly name in order to increase portability of the data.
+
 Formatters also analyze the members in the object graph:
 * A check is made to determine whether the object is marked with the `[Serializable]` attribute. If the object is not, a `SerializationException` is thrown.  
 * If the object is marked `[Serializable]`, a check is made to determine whether the object implements the `ISerializable` interface. If this is the case, `GetObjectData()` is called on the object.  

@@ -101,6 +101,18 @@ public interface ISerializable
 }
 ```
 
+### Custom Serialization Constructor
+
+If the `ISerializable` interface is used, a special constructor must also be defined.
+
+```cs
+[Serializable]
+class SomeClass : ISerializable
+{
+  protected SomeClass(SerializationInfo info, StreamingContext ctx) { /* ... */ }
+}
+```
+
 ### The Serialization Process
 
 When the `BinaryFormatter` serializes an object, the following information is used:

@@ -23,6 +23,8 @@ using (Stream fs = new File.OpenWrite("user.dat"))
 }
 ```
 
+All classes in a hierarchy must be marked as serializable, otherwise using types like `BinaryFormatter` or `SoapFormatter` will throw a `SerializationException` at runtime.
+
 ### Object Graphs
 
 The CLR accounts for all related objects as well to ensure that the data is persisted correctly. It does this by building an object graph.

@@ -90,7 +90,7 @@ The `System.Runtime.Serialization` namespace provides several types for this.
 * `[OptionalField]` - Mark field that can be missing. Used for version tolerance, where if a field is missing in a new version of the type it can be safely ignored.  
 * `SerializationInfo` - This class is essentially a dictionary, or _property bag_, holding name-value pairs of the type's state data to be serialized.  
 
-When the `BinaryFormatter` serializes an object, the following information is saved:
+When the `BinaryFormatter` serializes an object, the following information is used:
 * The fully qualified name of the objects in the graph (e.g. MyApp.MyClass).  
 * The name of the assembly defining the object graph (e.g. MyApp.exe).  
 * An instance of the `SerializationInfo` class that contains all stateful data maintained by the members in the object graph.  

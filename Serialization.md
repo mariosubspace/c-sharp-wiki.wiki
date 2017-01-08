@@ -79,7 +79,7 @@ Most types in the `System.Collections` namespace are serializable.
 
 ## Custom Serialization
 
-# `System.Runtime.Serialization`
+### System.Runtime.Serialization
 
 * `ISerializable` - You can implement this on a `[Serializable]` type to control its serialization.  
 * `ObjectIDGenerator` - Generates IDs for members in an object graph.  
@@ -89,19 +89,6 @@ Most types in the `System.Collections` namespace are serializable.
 * `[OnSerializing]` - Mark method to be called on before serialization.  
 * `[OptionalField]` - Mark field that can be missing. Used for version tolerance, where if a field is missing in a new version of the type it can be safely ignored.  
 * `SerializationInfo` - This class is essentially a dictionary, or _property bag_, holding name-value pairs of the type's state data to be serialized.  
-
-### Serialization Process
-
-When the `BinaryFormatter` serializes an object, the following information is used:
-* The fully qualified name of the objects in the graph (e.g. MyApp.MyClass).  
-* The name of the assembly defining the object graph (e.g. MyApp.exe).  
-* An instance of the `SerializationInfo` class that contains all stateful data maintained by the members in the object graph.  
-
-Formatters also analyze the members in the object graph:
-* A check is made to determine whether the object is marked with the `[Serializable]` attribute. If the object is not, a `SerializationException` is thrown.  
-* If the object is marked `[Serializable]`, a check is made to determine whether the object implements the `ISerializable` interface. If this is the case, `GetObjectData()` is called on the object.  
-* If the object does not implement `ISerializable`, the default serialization process is used, serializing all fields not marked `[NotSerialized]`.
-* Other serialization attributes are also examined.  
 
 ### ISerializable
 
@@ -114,3 +101,15 @@ public interface ISerializable
 }
 ```
 
+### The Serialization Process
+
+When the `BinaryFormatter` serializes an object, the following information is used:
+* The fully qualified name of the objects in the graph (e.g. MyApp.MyClass).  
+* The name of the assembly defining the object graph (e.g. MyApp.exe).  
+* An instance of the `SerializationInfo` class that contains all stateful data maintained by the members in the object graph.  
+
+Formatters also analyze the members in the object graph:
+* A check is made to determine whether the object is marked with the `[Serializable]` attribute. If the object is not, a `SerializationException` is thrown.  
+* If the object is marked `[Serializable]`, a check is made to determine whether the object implements the `ISerializable` interface. If this is the case, `GetObjectData()` is called on the object.  
+* If the object does not implement `ISerializable`, the default serialization process is used, serializing all fields not marked `[NotSerialized]`.
+* Other serialization attributes are also examined.  

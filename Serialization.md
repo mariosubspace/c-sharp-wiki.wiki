@@ -41,3 +41,34 @@ The CLR may represent this as such (specifics not certain from source material):
 ```
 [Car 3, ref 2], [Radio 2], [SpecialCar 1, ref 3, ref 2] 
 ```
+
+### Serialization Formatters
+
+.NET provides some types to do serialization.
+
+* `BinaryFormatter` in `System.Runtime.Serialization.Formatters.Binary`  
+* `SoapFormatter` in `System.Runtime.Serialization.Formatters.Soap`  
+* `XmlSerializer` in `System.Xml.Serialization`  
+
+The first two serialize all fields of an object. The XML formatter, on the other hand, only serializes public fields.
+
+Both the binary and SOAP formatters implement the `IFormatter` and `IRemotingFormatter` interfaces.
+
+```cs
+public interface IFormatter
+{
+  SerializationBinder Binder { get; set; }
+  StreamingContext Context { get; set; }
+  ISurrogateSelector SurrogateSelector { get; set; }
+  object Deserialize(Stream serializationStream);
+  void Serialize(Stream serializationStream, object graph);
+}
+```
+
+```cs
+public interface IRemotingFormatter : IFormatter
+{
+  object Deserialize(Stream serializationStream, HeaderHandler handler);
+  void Serialize(Stream serializationStream, object graph, Header[] headers);
+}
+```

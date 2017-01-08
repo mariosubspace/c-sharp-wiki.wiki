@@ -19,3 +19,18 @@ using (Stream fs = new File.OpenWrite("user.dat"))
   bf.Serialize(fs, userData); 
 }
 ```
+
+### Object Graphs
+
+The CLR accounts for all related objects as well to ensure that the data is persisted correctly. It does this by building an object graph.
+
+(3:Car) -> (2:Radio)
+(1:SpecialCar) -> (3:Car)
+(1:SpecialCar) -> (2:Radio)
+
+This is one way of representing a graph with three nodes, where: "Car" depends on "Radio", and "SpecialCar" depends on both "Car" and "Radio".
+
+The CLR represents this as such:
+```cs
+[Car 3, ref 2], [Radio 2], [SpecialCar 1, ref 3, ref 2] 
+```

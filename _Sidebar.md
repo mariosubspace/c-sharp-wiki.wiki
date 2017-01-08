@@ -1,7 +1,7 @@
 * [Abstract Classes](https://github.com/MarioSubspace/notes-c-sharp/wiki/Abstract-Classes)  
 * [Access Modifiers](https://github.com/MarioSubspace/notes-c-sharp/wiki/Access-Modifiers)  
 * [Anonymous Methods](https://github.com/MarioSubspace/notes-c-sharp/wiki/Anonymous-Methods)  
-  * [Lambdas](https://github.com/MarioSubspace/notes-c-sharp/wiki/Anonymous-Methods#lambda-expressions)  
+  * [Lambda Expressions](https://github.com/MarioSubspace/notes-c-sharp/wiki/Anonymous-Methods#lambda-expressions)  
 * [Anonymous Types](https://github.com/MarioSubspace/notes-c-sharp/wiki/Anonymous-Types)  
 * [Arrays](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays)  
   * [Matrices](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays#matrices)  
@@ -40,7 +40,7 @@
 * ["Is" and "As"](https://github.com/MarioSubspace/notes-c-sharp/wiki/"Is"-and-"As")  
 * ["Sealed" Keyword](https://github.com/MarioSubspace/notes-c-sharp/wiki/"Sealed"-Keyword)  
 
----  
+***   
 
 * [Boxing](https://github.com/MarioSubspace/notes-c-sharp/wiki/Boxing)  
 * [Conversion Methods](https://github.com/MarioSubspace/notes-c-sharp/wiki/Conversion-Methods)  

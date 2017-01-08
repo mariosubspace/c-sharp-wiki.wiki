@@ -1,1 +1,1 @@
-_Serialization_ is the process of persisting the state of an object into a stream. The persisted data contains all the necessary information you need to reconstruct (_deserialize_) the state of the object.
+_Serialization_ is the process of persisting the state of an object to a file or memory buffer. The persisted data contains all the necessary information you need to reconstruct (_deserialize_) the state of the object.

@@ -72,3 +72,7 @@ public interface IRemotingFormatter : IFormatter
   void Serialize(Stream serializationStream, object graph, Header[] headers);
 }
 ```
+
+### Collections
+
+Most types in the `System.Collections` namespace are serializable.

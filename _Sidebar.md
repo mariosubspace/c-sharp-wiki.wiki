@@ -32,6 +32,7 @@
 * [Properties](https://github.com/MarioSubspace/notes-c-sharp/wiki/Properties)  
 * [Reflection](https://github.com/MarioSubspace/notes-c-sharp/wiki/Reflection)  
 * [Serialization](https://github.com/MarioSubspace/notes-c-sharp/wiki/Serialization)  
+  * [Custom Serialization](https://github.com/MarioSubspace/notes-c-sharp/wiki/Serialization#custom-serialization)  
 * [Strings](https://github.com/MarioSubspace/notes-c-sharp/wiki/Strings)  
 * [Value Types](https://github.com/MarioSubspace/notes-c-sharp/wiki/Value-Types)  
   * [Structs](https://github.com/MarioSubspace/notes-c-sharp/wiki/Value-Types#structs)  

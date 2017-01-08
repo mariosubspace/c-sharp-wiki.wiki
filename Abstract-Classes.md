@@ -8,7 +8,7 @@ abstract class MyAbstractClass
 
 How to do the concrete implementation (extend the abstract class and override abstract methods):
 ```cs
-class AnotherClass : MyAbstractClass
+class ConcreteImplementation : MyAbstractClass
 {
   public override void AbstractMethod() { /* ... */ }
 }

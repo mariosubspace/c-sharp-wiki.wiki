@@ -12,7 +12,7 @@ public class UserPrefs
 
 Example using `BinaryFormatter` to write a `Serializable` object to a file stream.
 ```cs
-UserPrefs userData = new UserPrefs { "Blue", 24 };
+UserPrefs userData = new UserPrefs { WindowColor = "Blue", FontSize = 24 };
 BinaryFormatter bf = new BinaryFormatter();
 using (Stream fs = new File.OpenWrite("user.dat"))
 {

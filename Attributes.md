@@ -78,6 +78,16 @@ By convention, attribute classes are suffixed with 'Attribute'. For example,
 `SerializableAttribute`. However, C# allows you to leave out the word 'Attribute'
 when referring to it with the `[...]` syntax.
 
+Also, if you're setting multiple attributes on an item you can use commas to separate the attributes.
+```cs
+[NotSerialized, XmlAttribute]
+private int myInt;
+
+[NotSerialized]
+[XmlAttribute]
+private int myOtherInt;
+```
+
 ### Assembly-Level Attributes
 
 You can apply attributes to an entire assembly by specifying the `[assembly:]` tag

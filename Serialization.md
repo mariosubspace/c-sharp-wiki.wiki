@@ -24,9 +24,9 @@ using (Stream fs = new File.OpenWrite("user.dat"))
 
 The CLR accounts for all related objects as well to ensure that the data is persisted correctly. It does this by building an object graph.
 
-(3:Car) -> (2:Radio)  
-(1:SpecialCar) -> (3:Car)  
-(1:SpecialCar) -> (2:Radio)  
+(3: Car) -> (2: Radio)  
+(1: SpecialCar) -> (3: Car)  
+(1: SpecialCar) -> (2: Radio)  
 
 This is one way of representing a graph with three nodes, where: "Car" depends on "Radio", and "SpecialCar" depends on both "Car" and "Radio".
 

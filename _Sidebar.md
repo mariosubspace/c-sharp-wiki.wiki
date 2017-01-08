@@ -31,6 +31,7 @@
 * [Polymorphism](https://github.com/MarioSubspace/notes-c-sharp/wiki/Polymorphism)  
 * [Properties](https://github.com/MarioSubspace/notes-c-sharp/wiki/Properties)  
 * [Reflection](https://github.com/MarioSubspace/notes-c-sharp/wiki/Reflection)  
+* [Serialization](https://github.com/MarioSubspace/notes-c-sharp/wiki/Serialization)  
 * [Strings](https://github.com/MarioSubspace/notes-c-sharp/wiki/Strings)  
 * [Value Types](https://github.com/MarioSubspace/notes-c-sharp/wiki/Value-Types)  
   * [Structs](https://github.com/MarioSubspace/notes-c-sharp/wiki/Value-Types#structs)  

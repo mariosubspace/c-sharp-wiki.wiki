@@ -31,6 +31,6 @@ The CLR accounts for all related objects as well to ensure that the data is pers
 This is one way of representing a graph with three nodes, where: "Car" depends on "Radio", and "SpecialCar" depends on both "Car" and "Radio".
 
 The CLR may represent this as such (specifics not certain from source material):
-```cs
+```
 [Car 3, ref 2], [Radio 2], [SpecialCar 1, ref 3, ref 2] 
 ```

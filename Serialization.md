@@ -7,6 +7,9 @@ public class UserPrefs
 {
   public string WindowColor;
   public int FontSize;
+
+  [NotSerialized]
+  private int passcode;
 }
 ```
 

@@ -1,4 +1,4 @@
-* `public` Open to everyone.  
+* **`public`** Open to everyone.  
 * `private` Only members of the class.  
 * `protected` private + children.  
 * `internal` Only within the assembly.  

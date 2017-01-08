@@ -3,7 +3,7 @@ Welcome! These are an assortment of notes on various topics. Use this for quick 
 * [Abstract Classes](https://github.com/MarioSubspace/notes-c-sharp/wiki/Abstract-Classes)  
 * [Access Modifiers](https://github.com/MarioSubspace/notes-c-sharp/wiki/Access-Modifiers)  
 * [Anonymous Methods](https://github.com/MarioSubspace/notes-c-sharp/wiki/Anonymous-Methods)  
-  * [Lambdas](https://github.com/MarioSubspace/notes-c-sharp/wiki/Anonymous-Methods#lambda-expressions)  
+  * [Lambda Expressions](https://github.com/MarioSubspace/notes-c-sharp/wiki/Anonymous-Methods#lambda-expressions)  
 * [Anonymous Types](https://github.com/MarioSubspace/notes-c-sharp/wiki/Anonymous-Types)  
 * [Arrays](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays)  
   * [Matrices](https://github.com/MarioSubspace/notes-c-sharp/wiki/Arrays#matrices)  

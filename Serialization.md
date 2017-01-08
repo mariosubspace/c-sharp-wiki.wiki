@@ -77,7 +77,7 @@ public interface IRemotingFormatter : IFormatter
 
 Most types in the `System.Collections` namespace are serializable.
 
-## Customizing Serialization
+## Custom Serialization
 
 The `System.Runtime.Serialization` namespace provides several types for this.
 
@@ -96,3 +96,8 @@ When the `BinaryFormatter` serializes an object, the following information is sa
 * An instance of the `SerializationInfo` class that contains all stateful data maintained by the members in the object graph.  
 
 `SoapFormatter` follows a similar process, and `XmlSerializer` does not persist a type's fully qualified name or assembly name for portability.
+
+Formatters also analyze the members in the object graph:
+* A check is made to determine whether the object is marked with the `[Serializable]` attribute. If the object is not, a `SerializationException` is thrown.  
+* If the object is marked `[Serializable]`, a check is made to determine whether the object implements the `ISerializable` interface. If this is the case, `GetObjectData()` is called on the object.  
+* If the object does not implement `ISerializable`, the default serialization process is used, serializing all fields not marked `[NotSerialized]`.

@@ -40,6 +40,7 @@
 * ["Base" Keyword](https://github.com/MarioSubspace/notes-c-sharp/wiki/"Base"-Keyword)  
 * ["Is" and "As"](https://github.com/MarioSubspace/notes-c-sharp/wiki/"Is"-and-"As")  
 * ["Sealed" Keyword](https://github.com/MarioSubspace/notes-c-sharp/wiki/"Sealed"-Keyword)  
+* [nameof expression](https://github.com/mariosubspace/c-sharp-wiki/wiki/nameof-expression)  
 
 ***   
 

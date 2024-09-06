@@ -17,6 +17,6 @@ Card cardA = deckA?.Get(1);
 Card cardB = deckA?[2];
 ```
 
-CAUTION FOR UNITY ENGINE PROGRAMMERS: This style of null check does not work on Unity.Object objects such as GameObject or MonoBehaviours as those override the equality operators to do a custom null check instead of the object itself becoming null!
-
 If `deckA` turns out to be null, it will return null and not call `Get()` or do the array access.
+
+CAUTION FOR UNITY ENGINE PROGRAMMERS: This style of null check does not work on Unity.Object objects such as GameObject or MonoBehaviours as those override the equality operators to do a custom null check instead of the object itself becoming null!

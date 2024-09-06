@@ -29,7 +29,7 @@
 * [Null Operators](https://github.com/MarioSubspace/notes-c-sharp/wiki/Null-Operators)  
 * [Parameters](https://github.com/MarioSubspace/notes-c-sharp/wiki/Parameters)  
 * [Polymorphism](https://github.com/MarioSubspace/notes-c-sharp/wiki/Polymorphism)  
-* [Properties](https://github.com/MarioSubspace/notes-c-sharp/wiki/Properties)  
+* [Virtual Functions](https://github.com/MarioSubspace/notes-c-sharp/wiki/Virtual-Functions)  
 * [Reflection](https://github.com/MarioSubspace/notes-c-sharp/wiki/Reflection)  
 * [Serialization](https://github.com/MarioSubspace/notes-c-sharp/wiki/Serialization)  
   * [Custom Serialization](https://github.com/MarioSubspace/notes-c-sharp/wiki/Serialization#custom-serialization)  

@@ -32,7 +32,7 @@ i => (i % 2) == 0
 }
 ```
 
-As of .NET 4.6, you can use lambdas for member methods too.
+As of .NET 4.6, you can use lambdas for member methods too ("Expression bodied members").
 ```cs
 class MyClass
 {

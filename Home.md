@@ -30,7 +30,7 @@ Welcome! These are an assortment of notes on various topics. Use this for quick 
 * [Main](https://github.com/MarioSubspace/notes-c-sharp/wiki/Main)  
 * [Null Operators](https://github.com/MarioSubspace/notes-c-sharp/wiki/Null-Operators)  
 * [Parameters](https://github.com/MarioSubspace/notes-c-sharp/wiki/Parameters)  
-* [Polymorphism](https://github.com/MarioSubspace/notes-c-sharp/wiki/Polymorphism)  
+* [Virtual Functions](https://github.com/MarioSubspace/notes-c-sharp/wiki/Virtual-Functions)  
 * [Properties](https://github.com/MarioSubspace/notes-c-sharp/wiki/Properties)  
 * [Reflection](https://github.com/MarioSubspace/notes-c-sharp/wiki/Reflection)  
 * [Serialization](https://github.com/MarioSubspace/notes-c-sharp/wiki/Serialization)  
